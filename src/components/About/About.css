@@ -1,0 +1,11 @@
+.about {
+  padding: 2rem;
+  background: blue;
+  text-align: center;
+  color: #333;
+}
+
+.about h2 {
+  margin-bottom: 1rem;
+  color: #b0e0e6; /* mint accent */
+}

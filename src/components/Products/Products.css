@@ -1,0 +1,16 @@
+.products {
+  padding: 2rem;
+  background: #f5f5dc; /* soft beige */
+}
+
+.products h2 {
+  text-align: center;
+  color: #d8bfd8; /* lavender */
+}
+
+.products li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  color: #333;
+}
